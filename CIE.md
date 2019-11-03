@@ -1,3 +1,3 @@
-- [[CIEXYZ]]
+- [[CIE1931XYZ]]
 
 - [[CIE1960UCS]]
