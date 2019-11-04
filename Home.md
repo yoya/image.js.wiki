@@ -1,6 +1,6 @@
 Welcome to the image.js wiki!
 
-* ColorSpace
+# ColorSpace
 - [[RGB]]
 - [[CMYK]]
 - [[YUV]] - [[YCbCr]]
