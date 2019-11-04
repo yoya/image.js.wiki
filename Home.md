@@ -8,4 +8,6 @@ Welcome to the image.js wiki!
   - [[CIELAB]]
   - [[CIELCh]]
   - [[CIEHLC]]
+  - [[CIELUV]]
+
 
