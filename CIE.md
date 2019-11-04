@@ -1,5 +1,5 @@
 [[Home]] > [[CIE]]
 
-- [[CIE1931_XYZ]]
-- [[CIE1976_LAB]]
-- [[CIE1960_UCS]]
+- CIE1931 [[CIEXYZ]]
+- CIE1960 [[CIEUCS]]
+- CIE1976 [[CIELAB]]
