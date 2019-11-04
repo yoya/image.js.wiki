@@ -1,4 +1,4 @@
-[[Home]] > [[CIE]]
+[[Home]] > [[ColorSpace]] > [[CIE]]
 
 - https://en.wikipedia.org/wiki/CIELAB_color_space
 
