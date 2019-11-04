@@ -2,6 +2,10 @@ Welcome to the image.js wiki!
 
 # ColorSpace
 - [[RGB]]
+  - [[sRGB]]
+  - [[DCI-P3]] - [[DisplayP3]]
+  - [[AdobeRGB]] 
+  - [[ProPhotoRGB]] - [[scRGB]]
 - [[CMYK]]
 - [[YUV]] - [[YCbCr]]
   - [[BT.601]]
