@@ -10,3 +10,5 @@ Welcome to the image.js wiki!
 - [[CIE]]
   - [[CIEXYZ]] - [[CIEUCS]]
   - [[CIELAB]] - [[CIELUV]] - [[CIELCh]] - [[CIEHLC]]
+- [[HSV]] - [[HLS]]
+
