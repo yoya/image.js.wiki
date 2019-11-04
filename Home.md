@@ -8,10 +8,5 @@ Welcome to the image.js wiki!
   - [[BT.709]]
   - [[BT.2020]]
 - [[CIE]]
-  - [[CIEXYZ]]
-  - [[CIELAB]]
-  - [[CIELCh]]
-  - [[CIEHLC]]
-  - [[CIELUV]]
-
-
+  - [[CIEXYZ]] - [[CIEUCS]]
+  - [[CIELAB]] - [[CIELUV]] - [[CIELCh]] - [[CIEHLC]]
