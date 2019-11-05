@@ -9,3 +9,7 @@ Welcome to the image.js wiki!
   - [[CIEXYZ]]
   - [[CIELAB]]
 - [[HSV]] - [[HLS]]
+
+# [[LightSource]]
+
+- [[D65] - [[D50]]
