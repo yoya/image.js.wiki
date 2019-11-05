@@ -19,7 +19,7 @@
   - [[xvYCC]]
   - [[ICtCp]]
 - [[CIE]]
-  - [[CIEXYZ]] - [[CIEYxy] - [[CIEUCS]]
+  - [[CIEXYZ]] - [[CIExy] - [[CIEUCS]]
   - [[CIELAB]] - [[CIELUV]] - [[CIELCh]] - [[CIEHLC]]
 - [[HSV]] - [[HLS]]
 - [[LMS]]
