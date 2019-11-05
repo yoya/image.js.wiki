@@ -26,4 +26,5 @@
 
 # 参考
 
-- 
+-  各種表色系の計算式
+  - https://docsplayer.net/118522652-Microsoft-word-cms_colorgraphy_color_space_calc-doc.html
